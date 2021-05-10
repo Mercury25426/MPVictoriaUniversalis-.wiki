@@ -1,13 +1,14 @@
 # Wiki Homepage
 
-Here are a List of Features you should know before playing the Mod
+Here is a List of Features you should know before playing the Mod
 
+*Tips*
 * https://github.com/Mercury25426/MPVictoriaUniversalis-/wiki/National-Values[National Values]
 * National Ideas
 * Domestic Migration Attraction
 * Literacy Loss Every Year
 
-* * 
+*In-game Mod Tutorial*
 * Province Selectors
 * Mines
 * Revanchism
