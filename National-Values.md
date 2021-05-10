@@ -31,20 +31,27 @@
 * **Civilized National Values**
   * **Equality**
     * Effects:
-      * 
-      * 
+      * Assimilation Rate: +40.0%
+      * Social Reform Desire: +1.0%
+      * Militancy in Non-Colonial: -0.01
   * **Liberty**
     * Effects:
-      * 
-      * 
+      * Research Points Modifier: +5.0%
+      * Everyday needs for Poor Strata: +10.0%
+      * Everyday needs for Rich Strata: +10.0%
+      * Everyday needs for Middle Strata: +10.0%
+      * Immigrant Attraction: +50.0%
+      * Militancy for Non-Accepted: +0.02
   * **Might**
     * Effects:
-      * 
-      * 
+      * Monthly War Exhaustion: -0.02
+      * Leadership Modifier: +20.0%
+      * Assimilation Rate: -10.0%
   * **Order**
     * Effects:
-      * 
-      * 
+      * Factory Owner Cost: -10.0%
+      * RGO Output: +5.0%
+      * Consciousness in Non-Colonial: -0.01
 * Advanced National Values
   * **Unity**
     * Effects:
