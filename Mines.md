@@ -1,1 +1,1 @@
-Test
+Max mine sizes have been lowered to between 5,000 to 30,000 depending on the type and location of the mine. Laborers no longer promote into craftsmen unless their RGO is full and the excess starting laborers in mining provinces have been converted to artisans. Rubber, timber, and tropical wood RGOs now employ farmers instead of miners. A province selector decision was added to expand mining size that can be used once per province. This was done to more accurately model historical mining employment and allow provinces to have high output even with low populations.
