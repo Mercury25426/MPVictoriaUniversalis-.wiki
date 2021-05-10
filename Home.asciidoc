@@ -2,7 +2,7 @@
 
 Here is a List of Features you should know before playing the Mod
 
-* [Wiki Homepage](wiki)
+.* [Wiki Homepage](wiki)
   * [National Values](National-Values)
   * [National Ideas](National-Ideas)
   * [Domestic Migration Attraction](Domestic-Migration-Attraction)
@@ -16,5 +16,5 @@ Here is a List of Features you should know before playing the Mod
   * [Healthcare](Healthcare)
   * [Research & Literacy](Research-&-Literacy)
   * [Protip](Protip)
-* Info
+.* Info
   * [Literacy Loss Every Year](Literacy-Loss-Every-Year)
