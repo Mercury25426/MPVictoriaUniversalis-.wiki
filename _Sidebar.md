@@ -1,1 +1,1 @@
-* Wiki Homepage[Wiki Homepage](Homepage)
+* Wiki Homepage[https://github.com/Mercury25426/MPVictoriaUniversalis-/wiki](Homepage)
