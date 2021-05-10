@@ -1,6 +1,6 @@
 * [Wiki Homepage](https://github.com/Mercury25426/MPVictoriaUniversalis-/wiki)
   * [National Values](link)
-  * [National Ideas](National Ideas)
+  * [National Ideas](National-Ideas)
   * [Domestic Migration Attraction](link)
   * [Literacy Loss Every Year](link)
   * [Province Selectors](link)
