@@ -1,1 +1,1 @@
-Test
+Every 5 points of revanchism now increase both your mobilization pool and maximum solder cap in cored states by 0.5%, capped up to 5% each. Your country gains revanchism by losing core territory, and it is calculated by the number of provinces lost not by population lost. You can view your current revanchism by looking in the political tab next to your government type.
