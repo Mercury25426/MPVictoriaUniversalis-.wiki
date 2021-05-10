@@ -2,20 +2,19 @@
 
 Here is a List of Features you should know before playing the Mod
 
-.*Tips*
-* https://github.com/Mercury25426/MPVictoriaUniversalis-/wiki/National-Values[National Values]
-* National Ideas
-* Domestic Migration Attraction
-* Literacy Loss Every Year
-
-.*In-game Mod Tutorial*
-* Province Selectors
-* Mines
-* Revanchism
-* POP promotion
-* The Economy
-* Combat
-* Generals
-* Healthcare
-* Research & Literacy
-* Protip
+* [Wiki Homepage](wiki)
+  * [National Values](National-Values)
+  * [National Ideas](National-Ideas)
+  * [Domestic Migration Attraction](Domestic-Migration-Attraction)
+  * [Province Selectors](Province-Selectors)
+  * [Mines](Mines)
+  * [Revanchism](Revanchism)
+  * [POP promotion](POP-promotion)
+  * [The Economy](The-Economy)
+  * [Combat](Combat)
+  * [Generals](Generals)
+  * [Healthcare](Healthcare)
+  * [Research & Literacy](Research-&-Literacy)
+  * [Protip](Protip)
+* Info
+  * [Literacy Loss Every Year](Literacy-Loss-Every-Year)
