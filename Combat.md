@@ -1,1 +1,1 @@
-Test
+Lategame artillery only has roughly only 2.5x as much defense as attack, as opposed to four to one in vanilla. Guards and tanks have been buffed to be better than infantry in every aspect, but their costs have increased substantially to compensate. Commerce raiders and monitors were replaced by torpedo boats and submarines and a new aircraft carrier unit was introduced. Torpedo attack is a special type of attack that only affects capital ships and deals no damage to light ships. Torpedoes were taken away from all ships except submarines and torpedo boats.
