@@ -1,15 +1,15 @@
 * [Wiki Homepage](https://github.com/Mercury25426/MPVictoriaUniversalis-/wiki)
-  * National Values
-  * National Ideas
-  * Domestic Migration Attraction
-  * Literacy Loss Every Year
-  * Province Selectors
-  * Mines
-  * Revanchism
-  * POP promotion
-  * The Economy
-  * Combat
-  * Generals
-  * Healthcare
-  * Research & Literacy
-  * Protip
+  * [National Values](link)
+  * [National Ideas](link)
+  * [Domestic Migration Attraction](link)
+  * [Literacy Loss Every Year](link)
+  * [Province Selectors](link)
+  * [Mines](link)
+  * [Revanchism](link)
+  * [POP promotion](link)
+  * [The Economy](link)
+  * [Combat](link)
+  * [Generals](link)
+  * [Healthcare](link)
+  * [Research & Literacy](link)
+  * [Protip](link)
