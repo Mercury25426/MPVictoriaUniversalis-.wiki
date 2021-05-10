@@ -2,7 +2,7 @@
 
 Here are a List of Features you should know before playing the Mod
 
-* National Values
+* https://github.com/Mercury25426/MPVictoriaUniversalis-/wiki/National-Values[National Values]
 * National Ideas
 * Domestic Migration Attraction
 * Literacy Loss Every Year
