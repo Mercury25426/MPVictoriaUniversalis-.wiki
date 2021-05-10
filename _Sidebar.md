@@ -1,4 +1,4 @@
-* [Wiki Homepage](wiki)
+* [Wiki Homepage](home)
   * [National Values](National-Values)
   * [National Ideas](National-Ideas)
   * [Domestic Migration Attraction](Domestic-Migration-Attraction)
