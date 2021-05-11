@@ -12,5 +12,6 @@
   * [Healthcare](Healthcare)
   * [Research & Literacy](Research-&-Literacy)
   * [Protip](Protip)
+  * [Colonial Policies](Colonial-Policies)
 * Info
   * [Literacy Loss Every Year](Literacy-Loss-Every-Year)
