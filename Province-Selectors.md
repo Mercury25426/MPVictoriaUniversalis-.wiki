@@ -1,1 +1,3 @@
 There are several decisions denoted by the green titles in the decisions tab that give bonuses to specific provinces or states. In order to use these decisions, you must first build a Province selector (PS) building in the desired location. After enacting each decision, the PS used in the decision will be destroyed. Do not build more than one PS at a time, as the decisions will distribute their effects to a random owned province that both fulfills the conditions and has a PS, so having two or more built at the same time could result in your decision not firing in the province you wanted.
+
+![image](https://imgur.com/b5clE74.png)
