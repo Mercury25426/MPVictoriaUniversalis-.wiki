@@ -16,5 +16,6 @@ Here is a List of Features you should know before playing the Mod
   * [Healthcare](Healthcare)
   * [Research & Literacy](Research-&-Literacy)
   * [Protip](Protip)
+  * [Colonial Policies](Colonial-Policies)
 * Info
   * [Literacy Loss Every Year](Literacy-Loss-Every-Year)
