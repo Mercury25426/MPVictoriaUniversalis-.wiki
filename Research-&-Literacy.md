@@ -1,1 +1,3 @@
 Daily research points from average literacy was reduced and a new category of reforms called Research & Development was added that gives +0.2 RPs and -1% tax efficiency per level. There are 10 levels of R&D reforms and each level requires an additional 10% average literacy to pass. R&D reforms can be raised or lowered instantly and without cost via decision. At the beginning of every year, POPs with over 10% literacy will lose literacy  at a rate of 0.1% for every 10 literacy, so a POP with 50% literacy will lose 0.5% and a POP with 100% literacy will lose 1%. The max base cap for clergymen is 2% and is increased by 0.5% per school reform level, up to a max of 4%.
+
+![image](https://imgur.com/UvOgMJN.png)
