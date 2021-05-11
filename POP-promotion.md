@@ -1,1 +1,3 @@
 POP promotion factors and national focus bonuses has been split up into 3 tiers. Large states between 2M and 4M population have roughly 2/3rd the promotion rate as normal states, and massive states over 4M population have roughly 1/3rd the promotion rate as normal states. Most states won't reach 2M population before 1900 outside of China and India, so the split mainly serves to limit the growth of a civilized China.
+
+![image](https://imgur.com/X1Jo4ES.png)
