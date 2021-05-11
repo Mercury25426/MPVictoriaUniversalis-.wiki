@@ -34,6 +34,6 @@
 * **Industrial Goods**
   * All Industrial Goods pruduction Increased: +8.0%
 * **Domestic Migration Attraction**
-  * Using the Province Selector you can move your population to another province to most likely core a province or to help with industry
+  * Using the [Province Selectors](Province-Selectors) you can move your population to another province to most likely core a province or to help with industry
 * **Education Efficiency**
   * Education Efficiency: +15.0%
