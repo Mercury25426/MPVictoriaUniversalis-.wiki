@@ -70,7 +70,7 @@
       * Culture Tech Research: +20.0%
   * **Prosperity**
     * Effects:
-      * Tax Efficiency: +20.0%
+      * Tax Efficiency: +10.0%
       * Everyday needs for Poor Strata: +30.0%
       * Everyday needs for Rich Strata: +30.0%
       * Everyday needs for Middle Strata: +30.0%
@@ -79,8 +79,8 @@
       * Luxury needs for Middle Strata: +20.0%
       * Social Reform Desire: -20.0%
       * Immigrant Attraction: +30.0%
-      * Militancy in Non-Colonial: -0.02
-      * Tariff Efficiency: +40.0%
+      * Militancy for Core Pop: -0.02
+      * Tariff Efficiency: +10.0%
       * Commerce Tech Research: +30.0%
   * **Freedom**
     * Effects:
@@ -109,14 +109,15 @@
       * Comerce Tech Research: +10.0%
   * **Supremacy**
     * Effects:
-      * Monthly War Exhaustion: -0.10
+      * Monthly War Exhaustion: -0.2
       * Leadership Modifier: +30.0%
       * Supply Consumption: -10.0%
       * Assimilation Rate: -10.0%
       * Immigrant Attraction: -100.0%
       * Militancy in Non-Colonial: -0.05
       * Militancy for Non-Accepted: +0.05
-      * Army Tech Research: +10.0%
+      * Land Organisation: +10.0%
+      * Army Tech Research: +20.0%
       * Culture Tech Research: -10.0%
   * **Dominion**
     * Effects:
@@ -135,8 +136,8 @@
       * Everyday needs for Poor Strata: -10.0%
       * Everyday needs for Rich Strata: -10.0%
       * Everyday needs for Middle Strata: -10.0% 
-      * Factory Throughput: +40.0%
-      * RGO Output: +40.0%
+      * Factory Throughput: +20.0%
+      * RGO Output: +20.0%
       * Social Reform Desire: -20.0%
-      * Consciousness in Non-Colonial: -0.05
+      * Militancy for Core Pop: -0.05
       * Industry Tech Research: +20.0%
