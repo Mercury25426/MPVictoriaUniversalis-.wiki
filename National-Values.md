@@ -1,5 +1,5 @@
 # National Values
-![chart image](https://static.wikia.nocookie.net/popdemandmod/images/7/7b/NV_New-2.jpg/revision/latest?cb=20120102051111)
+![chart image](https://static.wikia.nocookie.net/popdemandmod/images/7/7b/NV_New-2.jpg)
 
 ### **Uncivilized National Values**
   * **Enlightenment**
