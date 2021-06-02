@@ -1,6 +1,11 @@
 # National Values
 ![chart image](https://static.wikia.nocookie.net/popdemandmod/images/7/7b/NV_New-2.jpg)
 
+### **Info**
+  * The Order Tree gives bonuses to Conservatives Support
+  * Fraternity Tree gives Socialist and Communists Support
+  * Liberty Tree gives Liberals and anarcho-liberal
+
 ### **Uncivilized National Values**
   * **Enlightenment**
     * Effects:
