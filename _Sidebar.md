@@ -13,6 +13,7 @@
   * [Research & Literacy](Research-&-Literacy)
   * [Protip](Protip)
   * [Colonial Policies](Colonial-Policies)
-* Info
+* Helpful Info
   * [Literacy Loss Every Year](Literacy-Loss-Every-Year)
   * [Early Colonization of Africa](Early-Colonization-of-Africa)
+  * [General Staff Modifier](General-Staff-Modifier)
