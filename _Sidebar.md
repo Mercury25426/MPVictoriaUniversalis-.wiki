@@ -1,7 +1,6 @@
 * [Wiki Homepage](home)
   * [National Values](National-Values)
   * [National Ideas](National-Ideas)
-  * [Domestic Migration Attraction](Domestic-Migration-Attraction)
   * [Province Selectors](Province-Selectors)
   * [Mines](Mines)
   * [Revanchism](Revanchism)
