@@ -5,151 +5,151 @@
 ## Modifier for each country
 
 * **Prussian High Command Modifier**
-    * Organization Regain = 10%
-    * Land Organization = 10%
-    * Land Unit Starting Experience = +5
-    * Reinforce Rate = 10%
+    * Organization Regain = +10%
+    * Land Organization = +10%
+    * Land Unit Starting Experience = +5xp
+    * Reinforce Rate = +10%
     * Leadership = +2
 
 * **German High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.1
-    * land_unit_start_experience = 5
-    * reinforce_speed = 0.1
-    * leadership = 3
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +10%
+    * Land Unit Starting Experience = +5xp
+    * Reinforce Speed = +10%
+    * Leadership = +3
 
 * **British High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.1
-    * naval_organisation = 0.2
-    * naval_unit_start_experience = 5
-    * reinforce_speed = 0.1
-    * leadership = 1
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +10%
+    * Naval Organization = +20%
+    * Naval Unity Starting Experience = +5xp
+    * Reinforce Speed = +10%
+    * Leadership = +1
 
 * **Italian High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.1
-    * naval_organisation = 0.5
-    * naval_unit_start_experience = 4
-    * land_unit_start_experience = 1
-    * reinforce_speed = 0.1
-    * leadership = 1
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +10%
+    * Naval Organization = +50%
+    * Naval Unity Starting Experience = +4xp
+    * Land Unit Starting Experience = +1xp
+    * Reinforce Speed = +10%
+    * Leadership = +1
 
 * **Russian High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.1
-    * naval_organisation = 0.1
-    * reinforce_speed = 0.1
-    * leadership = 2
-    * mobilisation_size = 0.01
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +10%
+    * Naval Organization = +10%
+    * Reinforce Speed = +10%
+    * Leadership = +2
+    * Mobilisation Size = +1%
 
 * **Soviet Union High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * reinforce_speed = 0.2
-    * leadership = 1
-    * mobilisation_size = 0.02
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Reinforce Speed = +20%
+    * Leadership = +1
+    * Mobilisation Size = +2%
 
 * **Swiss High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.3
-    * land_organisation = 0.1
-    * land_unit_start_experience = 10
-    * reinforce_speed = 0.3
-    * leadership = 1
-    * mobilisation_size = 0.5
+    * Infamy = +0.05
+    * Organization Regain = +30%
+    * Land Organization = +10%
+    * Land Unit Starting Experience = +10xp
+    * Reinforce Speed = +30%
+    * Leadership = +1
+    * Mobilisation Size = +50%
 
 * **French High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.2
-    * naval_organisation = 0.2
-    * naval_unit_start_experience = 1
-    * land_unit_start_experience = 2
-    * reinforce_speed = 0.1
-    * leadership = 1
-    * mobilisation_size = 0.01
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +20%
+    * Naval Organization = +20%
+    * Naval Unity Starting Experience = +1xp
+    * Land Unit Starting Experience = +2xp
+    * Reinforce Speed = +10%
+    * Leadership = +1
+    * Mobilisation Size = +1%
 
 * **Burgundian High Command Modifier**
-    * badboy = 0.05
-    * leadership = 3 
-    * mobilisation_size = 0.03
+    * Infamy = +0.05
+    * Leadership = +3 
+    * Mobilisation Size = +3%
 
 * **Spanish High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.2
-    * naval_organisation = 0.4
-    * naval_unit_start_experience = 3
-    * land_unit_start_experience = 3
-    * reinforce_speed = 0.1
-    * leadership = 2
-    * mobilisation_size = 0.03
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +20%
+    * Naval Organization = +40%
+    * Naval Unity Starting Experience = +3xp
+    * Land Unit Starting Experience = +3xp
+    * Reinforce Speed = +10%
+    * Leadership = +2
+    * Mobilisation Size = +3%
 
 * **Turkish High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.1
-    * naval_organisation = 0.4
-    * naval_unit_start_experience = 2
-    * land_unit_start_experience = 3
-    * reinforce_speed = 0.1
-    * leadership = 2
-    * mobilisation_size = 0.03
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +10%
+    * Naval Organization = +40%
+    * Naval Unity Starting Experience = +2xp
+    * Land Unit Starting Experience = +3xp
+    * Reinforce Speed = +10%
+    * Leadership = +2
+    * Mobilisation Size = +3%
 
 * **Japanese High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.2
-    * naval_organisation = 0.5
-    * naval_unit_start_experience = 5
-    * reinforce_speed = 0.1
-    * leadership = 3
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +20%
+    * Naval Organization = +50%
+    * Naval Unity Starting Experience = +5xp
+    * Reinforce Speed = +10%
+    * Leadership = +3
 
 * **Chinese High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * reinforce_speed = 0.1
-    * mobilisation_size = 0.05
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Reinforce Speed = +10%
+    * Mobilisation Size = +5%
 
 * **Austrian High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.4
-    * naval_organisation = 0.1
-    * land_unit_start_experience = 5
-    * reinforce_speed = 0.1
-    * leadership = 2
-    * mobilisation_size = 0.01
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +40%
+    * Naval Organization = +10%
+    * Land Unit Starting Experience = +5xp
+    * Reinforce Speed = +10%
+    * Leadership = +2
+    * Mobilisation Size = +1%
 
 * **American High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.2
-    * naval_organisation = 0.2
-    * naval_unit_start_experience = 2
-    * land_unit_start_experience = 3
-    * reinforce_speed = 0.1
-    * leadership = 2
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +20%
+    * Naval Organization = +20%
+    * Naval Unity Starting Experience = +2xp
+    * Land Unit Starting Experience = +3xp
+    * Reinforce Speed = +10%
+    * Leadership = +2
 
 * **Dutch High Command Modifier**
-    * badboy = 0.05
-    * org_regain = 0.1
-    * land_organisation = 0.2
-    * naval_organisation = 0.2
-    * naval_unit_start_experience = 2
-    * land_unit_start_experience = 3
-    * reinforce_speed = 0.1
-    * leadership = 3
+    * Infamy = +0.05
+    * Organization Regain = +10%
+    * Land Organization = +20%
+    * Naval Organization = +20%
+    * Naval Unity Starting Experience = +2xp
+    * Land Unit Starting Experience = +3xp
+    * Reinforce Speed = 10%
+    * Leadership = +3
 
 * **Other Nations High Command Modifier**
-    * org_regain = 0.1
-    * land_organisation = 0.1
-    * land_unit_start_experience = 5
-    * reinforce_speed = 0.1
-    * leadership = 2
-    * badboy = 0.05
+    * Organization Regain = +10%
+    * Land Organization = +10%
+    * Land Unit Starting Experience = +5xp
+    * Reinforce Speed = +10%
+    * Leadership = +2
+    * Infamy = +0.05
