@@ -2,10 +2,9 @@
 
 Here is a List of Features you should know before playing the Mod
 
-* [Wiki Homepage](wiki)
+* [Wiki Homepage](home)
   * [National Values](National-Values)
   * [National Ideas](National-Ideas)
-  * [Domestic Migration Attraction](Domestic-Migration-Attraction)
   * [Province Selectors](Province-Selectors)
   * [Mines](Mines)
   * [Revanchism](Revanchism)
@@ -17,5 +16,7 @@ Here is a List of Features you should know before playing the Mod
   * [Research & Literacy](Research-&-Literacy)
   * [Protip](Protip)
   * [Colonial Policies](Colonial-Policies)
-* Info
+* Helpful Info
   * [Literacy Loss Every Year](Literacy-Loss-Every-Year)
+  * [Early Colonization of Africa](Early-Colonization-of-Africa)
+  * [General Staff Modifier](General-Staff-Modifier)
