@@ -2,9 +2,10 @@
 ![chart image](https://static.wikia.nocookie.net/popdemandmod/images/7/7b/NV_New-2.jpg)
 
 ### **Info**
-  * The Order Tree gives bonuses to Conservatives Support
+  * The Order Tree gives Conservative Support
   * Fraternity Tree gives Socialist and Communists Support
-  * Liberty Tree gives Liberals and anarcho-liberal
+  * Liberty Tree gives Liberals and anarcho-liberal Support
+  * Might Tree gives Reactionaries and Fascists Support
 
 ### **Uncivilized National Values**
   * **Enlightenment**
