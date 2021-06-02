@@ -15,3 +15,4 @@
   * [Colonial Policies](Colonial-Policies)
 * Info
   * [Literacy Loss Every Year](Literacy-Loss-Every-Year)
+  * [Early Colonization of Africa](Early-Colonization-of-Africa)
