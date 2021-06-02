@@ -5,11 +5,11 @@
 ## Modifier for each country
 
 * **Prussian High Command Modifier**
-    * org_regain = 0.1
-    * land_organisation = 0.1
-    * land_unit_start_experience = 5
-    * reinforce_speed = 0.1
-    * leadership = 2
+    * Organization Regain = 10%
+    * Land Organization = 10%
+    * Land Unit Starting Experience = +5
+    * Reinforce Rate = 10%
+    * Leadership = +2
 
 * **German High Command Modifier**
     * badboy = 0.05
