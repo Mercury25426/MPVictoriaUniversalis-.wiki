@@ -1,1 +1,1 @@
-Wiki Building in Progress
+To Prevent nations that have a literacy gain of 0.2% per month a modifier will fire every year to counter the overpowered literacy gain but you will still gain a decent amount of literacy.
